@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f58249">
+<meta name="description" content="MR.KLЁN — кофейня с завтраками весь день, кофе местной обжарки и авторскими чаями.">
+<title>MR.KLЁN — завтраки, кофе и боулы</title>
+<link rel="preload" href="assets/fonts/cormorant-garamond-600.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="local-fonts.css">
+<link rel="stylesheet" href="style.css?v=single-menu-button">
+<script defer src="menu.js"></script>
+<script defer src="app.js?v=continuous-cover"></script>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner">
+<a class="brand" href="./" aria-label="MR.KLЁN, главная"><img src="assets/logo.svg" alt=""><span>MR.KLЁN</span></a>
+<nav aria-label="Основная навигация"><a href="./#menu">Меню</a><a href="./#about">О кофейне</a><a href="?page=history" id="history-link">История</a><a href="./#contacts">Контакты</a></nav>
+<a class="top-cta" href="./#menu">Смотреть меню</a>
+</div></header>
+<main id="home">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <dl class="hero-facts" aria-label="MR.KLЁN в цифрах">
+      <div class="guest-fact">
+        <dt>Гостей накормили</dt>
+        <dd><strong data-count aria-label="Более 20 тысяч">20 000+</strong></dd>
+      </div>
+      <div class="experience-fact">
+        <dt>С вами с апреля 2023</dt>
+        <dd><strong data-years>3 года</strong><span data-months>7 месяцев</span></dd>
+      </div>
+    </dl>
+    <div class="hero-layout">
+      <div class="hero-copy">
+        <h1 id="hero-title">Хороший день<br>начинается<br><em>в MR.KLЁN.</em></h1>
+        <p class="intro">Кофе местной обжарки, любимые каши и боулы. Завтраки с 9:00 до 21:00 — приходите, когда захочется.</p>
+        <a class="hero-about" href="#about">О кофейне</a>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-cup" src="assets/hero-cup.webp" width="1200" height="1097" alt="Капучино с узором на молочной пенке в керамической чашке" fetchpriority="high">
+      </div>
+    </div>
+    <div class="hero-contacts" aria-label="Посетить кофейню">
+      <a data-contact="route" href="#contacts">Дзержинск, проспект Ленина, 67</a>
+      <a data-contact="phone" href="#contacts">+7 (909) 287-90-99</a>
+      <a data-contact="social" href="#contacts">ВКонтакте</a>
+    </div>
+  </div>
+</section>
+<section class="menu-section" id="menu"><div class="wrap">
+<div class="section-head reveal"><div><p class="eyebrow"><i></i> ВЫБИРАЙТЕ ПО ВКУСУ</p><h2>Наше меню</h2></div><p>От первого капучино до позднего завтрака.</p></div>
+<div id="categories" class="categories" role="group" aria-label="Категории меню"></div>
+<div id="cards" class="cards" aria-live="polite"></div>
+<p class="demo">Демонстрационное меню. Актуальные позиции и цены уточняйте в кофейне.</p>
+</div></section>
+<section id="about" class="wrap about"><div class="gallery reveal"><img src="assets/interior.jpg" alt="Светлое пространство кофейни" loading="lazy"><img src="assets/pour.jpg" alt="Бариста наливает молоко в чашку кофе" loading="lazy"></div><div class="reveal"><p class="eyebrow"><i></i> О КОФЕЙНЕ</p><h2>Место для<br>тёплых встреч</h2><p>В MR.KLЁN завариваем авторские чаи и готовим кофе из зёрен Никарагуа и Гватемалы. Подаём завтраки весь день, а к кофе предлагаем веганские десерты.</p><p>У нас есть парковка, доставка и кейтеринг. Можно приходить с собаками ростом до 35 см.</p><a class="outline" href="?page=history">История кофейни</a></div></section>
+</main>
+<main id="history" hidden>
+<section class="wrap history-layout"><div><p class="eyebrow"><i></i> ИСТОРИЯ MR.KLЁN</p><h1>Мы открылись<br><em>в апреле 2023</em></h1><p class="intro">С тех пор накормили более 20 000 гостей. Наши каши полюбили даже те, кто раньше их обходил стороной, а за боулами к нам приезжают из других городов.</p><p class="intro">С самого открытия варим кофе из зёрен Никарагуа и Гватемалы местной обжарки, завариваем авторские чаи и готовим завтраки до 21:00.</p><a class="primary" href="./#menu">Открыть меню</a></div><img src="assets/pour.jpg" alt="Бариста готовит кофе"></section>
+<section class="stat"><div class="wrap stat-inner"><strong data-count aria-label="Более 20 тысяч">20 000+</strong><div><h2>гостей накормили</h2><p>С апреля 2023 года</p></div></div></section>
+</main>
+<footer id="contacts"><div class="wrap footer-layout"><div><a class="brand" href="./"><img src="assets/logo.svg" alt=""><span>MR.KLЁN</span></a><p>Завтраки с 9:00 до 21:00</p></div><div><h2>Контакты</h2><p id="address"></p><div id="contact-actions" class="contact-actions"></div></div></div></footer>
+<dialog id="detail" aria-labelledby="detail-title"><div class="detail-content"><button class="close" aria-label="Закрыть" autofocus>×</button><img id="detail-photo" alt=""><div class="detail-copy"><h2 id="detail-title"></h2><p id="detail-ingredients"></p><fieldset id="variants"><legend>Объём или порция</legend></fieldset><p id="detail-price" aria-live="polite"></p></div></div></dialog>
+</body></html>
